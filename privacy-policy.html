@@ -24,13 +24,27 @@
     th, td { border: 1px solid #e4ddd4; padding: 10px; text-align: left; vertical-align: top; }
     th { background: #f0ede8; }
     footer { margin-top: 3em; font-size: 0.85rem; color: #6b6560; }
+    
+    /* Karanlık Mod (Dark Mode) Desteği */
+    @media (prefers-color-scheme: dark) {
+      body { color: #e8e6e3; background: #1a1a1a; }
+      h1 { color: #e67350; }
+      h2 { color: #d1cbc5; border-bottom-color: #333333; }
+      h3 { color: #b3aea8; }
+      a { color: #e67350; }
+      .meta { color: #a19b95; }
+      .box { background: #242424; border-color: #333333; }
+      th, td { border-color: #333333; }
+      th { background: #2a2a2a; }
+      footer { color: #a19b95; }
+    }
   </style>
 </head>
 <body>
 
   <h1>Gizlilik Politikası</h1>
   <p class="meta">
-    <strong>Uygulama:</strong> PhotoLoc (bundle: com.osman.photoloc / com.osman.photoloc)<br />
+    <strong>Uygulama:</strong> PhotoLoc (iOS: com.osman.photoloc · Android: com.osman.photoloc)<br />
     <strong>Yürürlük tarihi:</strong> 18 Mayıs 2026<br />
     <strong>Son güncelleme:</strong> 18 Mayıs 2026
   </p>
@@ -45,7 +59,7 @@
 
   <h2>1. Veri Sorumlusu ve İletişim</h2>
   <p>
-    KVKK kapsamında veri sorumlusu: <strong>Osman Ertuğrul Kestioğlu</strong> (bireysel geliştirici; PhotoLoc mobil uygulaması).
+    KVKK kapsamında veri sorumlusu: <strong>Osman Ertuğrul Kestioğlu</strong> (İstanbul, Türkiye – bireysel geliştirici; PhotoLoc mobil uygulaması).
     Ticari şirket bulunmamaktadır (“Veri Sorumlusu”, “biz”, “bize”, “bizim”).
   </p>
   <div class="box">
@@ -71,7 +85,7 @@
   <ul>
     <li>E-posta adresi, kullanıcı adı</li>
     <li>Firebase Authentication kullanıcı kimliği (UID)</li>
-    <li>Şifre (yalnızca Firebase tarafında hash’lenmiş; düz metin olarak tarafımızca saklanmaz)</li>
+    <li>Şifre (yalnızca Firebase tarafında şifrelenmiş [hash] olarak tutulur; düz metin olarak tarafımızca saklanmaz)</li>
   </ul>
 
   <h3>3.2. Konum verileri</h3>
@@ -85,7 +99,7 @@
   <h3>3.3. Görsel ve içerik verileri</h3>
   <ul>
     <li>Kamera ile çekilen veya galeriden seçilen fotoğraflar (expo-camera, expo-image-picker)</li>
-    <li>Yükleme öncesi görsel sıkıştırma (expo-image-manipulator)</li>
+    <li>Yükleme öncesi görsel sıkıştırma verileri (expo-image-manipulator)</li>
     <li>Mekân başlığı, açıklama, kategori, çekim zamanı önerileri, koordinatlar</li>
     <li>Yorumlar, 1–5 yıldız puanları</li>
     <li>Favori mekân kimlikleri ve isteğe bağlı favori grup adları</li>
@@ -94,9 +108,9 @@
 
   <h3>3.4. Cihaz ve teknik veriler</h3>
   <ul>
-    <li>Push bildirim kayıt token’ı (Expo Push / Firebase ile; yalnızca bildirim izni verilirse)</li>
+    <li>Push bildirim kayıt jetonu (Expo Push / Firebase ile; yalnızca bildirim izni verilirse)</li>
     <li>Tema tercihi (açık/koyu/sistem) — AsyncStorage</li>
-    <li>Onboarding tamamlanma durumu — AsyncStorage</li>
+    <li>Karşılama ekranı (onboarding) tamamlanma durumu — AsyncStorage</li>
     <li>“Beni hatırla” tercihi — AsyncStorage; e-posta ve şifre — expo-secure-store (cihazda şifreli)</li>
     <li>iOS UserDefaults erişimi (CA92.1 — uygulama işlevselliği için)</li>
     <li>Olağan günlük kayıtlar: işletim sistemi, uygulama sürümü, hata günlükleri (varsa)</li>
@@ -114,8 +128,8 @@
       <tr>
         <th>Amaç</th>
         <th>Veri</th>
-        <th>KVKK hukuki sebep</th>
-        <th>GDPR hukuki dayanak</th>
+        <th>KVKK Hukuki Sebep</th>
+        <th>GDPR Hukuki Dayanak</th>
       </tr>
     </thead>
     <tbody>
@@ -150,7 +164,7 @@
         <td>Rıza (Art. 6(1)(a))</td>
       </tr>
       <tr>
-        <td>Güvenlik, kötüye kullanım önleme</td>
+        <td>Güvenlik, kötüye kullanımı önleme</td>
         <td>Log, IP (sağlayıcı kayıtları)</td>
         <td>Meşru menfaat; hukuki yükümlülük</td>
         <td>Meşru menfaat (Art. 6(1)(f))</td>
@@ -165,7 +179,7 @@
     <li><strong>Fotoğraf kitaplığı / medya:</strong> Galeriden görsel seçme; iOS’ta isteğe bağlı kaydetme izni.</li>
     <li><strong>Bildirimler:</strong> Fotoğraf onayı/red bildirimleri (isteğe bağlı).</li>
   </ul>
-  <p>İzinleri cihaz ayarlarından her zaman geri alabilirsiniz; bazı özellikler kısıtlanabilir.</p>
+  <p>İzinleri cihaz ayarlarından her zaman geri alabilirsiniz; bu durumda bazı özellikler kısıtlanabilir.</p>
 
   <h2>6. Üçüncü Taraf Hizmet Sağlayıcılar ve Veri Aktarımı</h2>
   <p>
@@ -200,21 +214,21 @@
     <li>Kullanım politikası: <a href="https://operations.osmfoundation.org/policies/nominatim/" target="_blank" rel="noopener">OSMF Nominatim Usage Policy</a></li>
   </ul>
 
-  <h3>6.4. Expo (Expo LLC) — Push bildirimleri</h3>
+  <h3>6.4. Expo (Expo LLC) — Push Bildirimleri</h3>
   <p>
-    Push token üretimi ve iletimi Expo altyapısı üzerinden; Apple Push Notification service (APNs) / Firebase Cloud Messaging.
+    Push token üretimi ve iletimi Expo altyapısı üzerinden; Apple Push Notification service (APNs) / Firebase Cloud Messaging aracılığıyla sağlanır.
   </p>
   <ul>
     <li>Politika: <a href="https://expo.dev/privacy" target="_blank" rel="noopener">expo.dev/privacy</a></li>
   </ul>
 
-  <h3>6.5. Apple ve Google (dağıtım platformları)</h3>
+  <h3>6.5. Apple ve Google (Dağıtım Platformları)</h3>
   <p>
     Uygulama mağazası işlemleri, cihaz uyumluluğu ve platform politikaları kapsamında Apple/Google ile sınırlı teknik
     veri paylaşımı söz konusu olabilir.
   </p>
 
-  <h3>6.6. Yurtdışına aktarım (KVKK m.9 / GDPR Bölüm V)</h3>
+  <h3>6.6. Yurtdışına Aktarım (KVKK m.9 / GDPR Bölüm V)</h3>
   <p>
     Firebase ve Google hizmetleri nedeniyle verileriniz Türkiye dışına aktarılabilir. Aktarım; Standard Contractual
     Clauses (SCC), Google/Firebase veri işleme şartları ve KVKK Kurulu’nun yurtdışı aktarım usullerine dayanılarak
@@ -223,66 +237,66 @@
 
   <h2>7. Saklama Süreleri</h2>
   <ul>
-    <li><strong>Hesap verileri:</strong> Hesabınız aktif olduğu sürece; silme talebinden sonra makul süre içinde silinir (yedekler dahil, en geç 90 gün).</li>
-    <li><strong>Kullanıcı içeriği:</strong> Silmeniz veya moderasyon kararıyla kaldırılana kadar; yasal yükümlülükler saklı.</li>
-    <li><strong>Şikayet kayıtları:</strong> İnceleme ve hukuki koruma için en fazla 2 yıl.</li>
-    <li><strong>Push token:</strong> Hesap silinene veya bildirim izni kaldırılana kadar.</li>
-    <li><strong>Beni hatırla:</strong> Tercihi kapatana veya çıkış yapana kadar (Secure Store temizlenir).</li>
-    <li><strong>Sunucu günlükleri:</strong> Sağlayıcı varsayılanları (genellikle 30–90 gün).</li>
+    <li><strong>Hesap verileri:</strong> Hesabınız aktif olduğu sürece saklanır; silme talebinden sonra makul süre içinde silinir (yedekler dahil, en geç 90 gün).</li>
+    <li><strong>Kullanıcı içeriği:</strong> Sizin tarafınızdan silinene veya moderasyon kararıyla kaldırılana kadar saklanır; yasal yükümlülükler saklıdır.</li>
+    <li><strong>Şikayet kayıtları:</strong> İnceleme ve hukuki koruma amacıyla en fazla 2 yıl saklanır.</li>
+    <li><strong>Push token:</strong> Hesap silinene veya bildirim izni kaldırılana kadar saklanır.</li>
+    <li><strong>Beni hatırla:</strong> Tercihi kapatana veya çıkış yapana kadar saklanır (bu durumda Secure Store temizlenir).</li>
+    <li><strong>Sunucu günlükleri:</strong> Sağlayıcı varsayılanlarına göre tutulur (genellikle 30–90 gün).</li>
   </ul>
 
   <h2>8. Güvenlik Önlemleri</h2>
   <p>
     Firestore ve Storage için güvenlik kuralları; HTTPS ile aktarım; Firebase Auth ile kimlik doğrulama;
-    admin yetkileri için özel custom claims; şifrelerin hash’lenmesi; cihazda Secure Store. %100 güvenlik garanti
+    yönetici (admin) yetkileri için özel yetkilendirmeler (custom claims); şifrelerin hash'lenmesi ve cihazda Secure Store kullanımı gibi önlemler alınmaktadır. %100 güvenlik garanti
     edilemez; ciddi ihlal durumunda yasal sürelerde bilgilendirme yapılır (KVKK/GDPR).
   </p>
 
   <h2>9. Otomatik Karar Verme ve Profilleme</h2>
   <p>
-    Uygulama, yalnızca “en yakın” sıralama gibi konum tabanlı teknik sıralama yapar; hukuki veya benzeri önemli
+    Uygulama, yalnızca “en yakın” sıralama gibi konum tabanlı teknik sıralamalar yapar; hukuki veya benzeri önemli
     etkiler doğuran otomatik karar veya profilleme yapılmaz.
   </p>
 
   <h2>10. Haklarınız</h2>
 
-  <h3>10.1. KVKK (Türkiye) kapsamında</h3>
-  <p>Kanunun 11. maddesi uyarınca; işlenip işlenmediğini öğrenme, bilgi talep etme, düzeltme, silme, aktarım,
+  <h3>10.1. KVKK (Türkiye) Kapsamında</h3>
+  <p>Kanunun 11. maddesi uyarınca; kişisel verilerinizin işlenip işlenmediğini öğrenme, bilgi talep etme, düzeltme, silme, aktarım,
   itiraz, zararın giderilmesini talep etme haklarına sahipsiniz. KVKK başvurularınızı
   <a href="mailto:photoloc.destek@gmail.com">photoloc.destek@gmail.com</a> adresine iletebilirsiniz.
   Şikâyet: <a href="https://www.kvkk.gov.tr" target="_blank" rel="noopener">Kişisel Verileri Koruma Kurumu</a>.</p>
 
-  <h3>10.2. GDPR (AB/AEA) kapsamında</h3>
-  <p>Erişim, düzeltme, silme (“unutulma”), işlemeyi kısıtlama, taşınabilirlik, itiraz ve rızayı geri çekme;
-  denetim otoritesine şikâyet hakkı (ikamet ülkenizdeki DPA). Talepleriniz için destek:
+  <h3>10.2. GDPR (AB/AEA) Kapsamında</h3>
+  <p>Erişim, düzeltme, silme (“unutulma”), işlemeyi kısıtlama, taşınabilirlik, itiraz ve rızayı geri çekme haklarınız ile
+  denetim otoritesine şikâyet hakkınız (ikamet ülkenizdeki DPA) bulunmaktadır. Talepleriniz için destek:
   <a href="mailto:photoloc.destek@gmail.com">photoloc.destek@gmail.com</a>.
-  Rıza dayalı işlemler (konum, bildirim, beni hatırla) rıza geri çekilince durdurulur.</p>
+  Rızaya dayalı işlemler (konum, bildirim, beni hatırla) rıza geri çekilince durdurulur.</p>
 
   <h2>11. Hesap ve Veri Silme</h2>
   <p>
-    Uygulama içinden çıkış yapabilir; hesap ve veri silme için <a href="mailto:photoloc.destek@gmail.com">photoloc.destek@gmail.com</a>
-    adresine “Hesap silme talebi” konulu e-posta gönderin. Kimliğinizi doğrulamak için kayıtlı e-posta adresinizden
-    yazmanız istenebilir. Silme, yasal saklama zorunlulukları ve anonimleştirilmiş istatistikler saklı kalmak kaydıyla uygulanır.
+    Uygulama içinden istediğiniz zaman hesabınızı silebilirsiniz. Destek için <a href="mailto:photoloc.destek@gmail.com">photoloc.destek@gmail.com</a>
+    adresine “Hesap silme talebi” konulu e-posta gönderebilirsiniz. Kimliğinizi doğrulamak için kayıtlı e-posta adresinizden
+    yazmanız istenebilir. Silme işlemi, yasal saklama zorunlulukları ve anonimleştirilmiş istatistikler saklı kalmak kaydıyla uygulanır.
   </p>
 
   <h2>12. Çocukların Gizliliği</h2>
   <p>
-    Uygulama bilerek 13 yaş altından kişisel veri toplamaz. Ebeveyn/veli olarak böyle bir kullanım fark ederseniz
-    <a href="mailto:photoloc.destek@gmail.com">photoloc.destek@gmail.com</a> adresine yazın; veriler silinir.
+    Uygulama, bilerek 13 yaş altındaki kişilerden kişisel veri toplamaz. Ebeveyn veya veli olarak böyle bir kullanım fark ederseniz
+    lütfen <a href="mailto:photoloc.destek@gmail.com">photoloc.destek@gmail.com</a> adresine yazın; ilgili veriler derhal silinir.
   </p>
 
   <h2>13. Politika Değişiklikleri</h2>
   <p>
-    Politika güncellenebilir. Önemli değişiklikler Uygulama içi bildirim veya bu sayfanın güncellenmesiyle duyurulur.
-    Yürürlük tarihi sayfa başında belirtilir. Kullanıma devam, güncellenmiş metnin kabulü anlamına gelebilir;
-    mevzuatın gerektirdiği hallerde ayrıca onay istenir.
+    Politika zaman zaman güncellenebilir. Önemli değişiklikler Uygulama içi bildirim veya bu sayfanın güncellenmesiyle duyurulur.
+    Yürürlük tarihi sayfanın başında belirtilir. Kullanıma devam etmeniz, güncellenmiş metnin kabulü anlamına gelebilir;
+    mevzuatın gerektirdiği hallerde ayrıca onayınız istenir.
   </p>
 
   <h2>14. Uygulama Mağazası Gereklilikleri</h2>
   <p>
-    Apple App Store ve Google Play Geliştirici Program politikalarına uyum için bu Politika herkese açık URL’de
-    yayınlanır ve Uygulama içinden erişilebilir. App Store “App Privacy” / Play Console “Veri güvenliği” bölümlerinde
-    beyan edilen veri türleri bu Politika ile tutarlı olmalıdır.
+    Apple App Store ve Google Play Geliştirici Program politikalarına uyum için bu Politika herkese açık bir bağlantıda (URL)
+    yayınlanır ve Uygulama içinden erişilebilir tutulur. App Store “App Privacy” ve Play Console “Veri güvenliği” bölümlerinde
+    beyan edilen veri türleri bu Politika ile tutarlıdır.
   </p>
 
   <footer>

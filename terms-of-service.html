@@ -21,6 +21,18 @@
     .meta { color: #6b6560; font-size: 0.9rem; margin-bottom: 2em; }
     .box { background: #fff; border: 1px solid #e4ddd4; border-radius: 12px; padding: 16px 18px; margin: 1em 0; }
     footer { margin-top: 3em; font-size: 0.85rem; color: #6b6560; }
+
+    /* Karanlık Mod (Dark Mode) Desteği */
+    @media (prefers-color-scheme: dark) {
+      body { color: #e8e6e3; background: #1a1a1a; }
+      h1 { color: #e67350; }
+      h2 { color: #d1cbc5; border-bottom-color: #333333; }
+      h3 { color: #b3aea8; }
+      a { color: #e67350; }
+      .meta { color: #a19b95; }
+      .box { background: #242424; border-color: #333333; }
+      footer { color: #a19b95; }
+    }
   </style>
 </head>
 <body>
@@ -41,7 +53,7 @@
 
   <h2>1. Taraflar ve Tanımlar</h2>
   <p>
-    <strong>Hizmet Sağlayıcı:</strong> Osman Ertuğrul Kestioğlu (bireysel geliştirici; PhotoLoc mobil uygulaması). Ticari şirket bulunmamaktadır (“biz”, “bize”, “bizim”).<br />
+    <strong>Hizmet Sağlayıcı:</strong> Osman Ertuğrul Kestioğlu (İstanbul, Türkiye – bireysel geliştirici; PhotoLoc mobil uygulaması). Ticari şirket bulunmamaktadır (“biz”, “bize”, “bizim”).<br />
     <strong>Kullanıcı:</strong> Uygulamayı kullanan gerçek kişi.<br />
     <strong>İçerik:</strong> Mekân kayıtları, fotoğraflar, metinler, yorumlar, puanlar, favoriler ve şikayetler dahil
     kullanıcı tarafından sağlanan tüm materyaller.<br />
@@ -57,15 +69,15 @@
   <p>
     PhotoLoc, kullanıcıların Türkiye ve ilgili bölgelerdeki fotoğraf çekim noktalarını paylaşmasına ve keşfetmesine
     olanak tanıyan bir topluluk platformudur. Mekân bilgileri, koordinatlar, fotoğraflar ve yorumlar kullanıcılar
-    tarafından sağlanır; doğruluk, güncellik, güvenlik veya yasal uygunluk konusunda garanti verilmez.
+    tarafından sağlanır; doğruluk, güncellik, güvenlik veya yasal uygunluk konusunda hiçbir garanti verilmez.
     Seyahat, fotoğraf çekimi veya fiziksel ziyaret kararlarınız tamamen kendi sorumluluğunuzdadır.
   </p>
 
   <h2>3. Uygunluk ve Hesap</h2>
   <ol>
-    <li>Uygulama en az <strong>13 yaş</strong> için tasarlanmıştır; 13–18 yaş arası yasal temsilci onayı önerilir.</li>
+    <li>Uygulama en az <strong>13 yaş</strong> için tasarlanmıştır; 13–18 yaş arası kullanıcılar için yasal temsilci onayı önerilir.</li>
     <li>Kayıt için doğru e-posta ve kullanıcı adı vermeyi; hesap bilgilerinizi gizli tutmayı kabul edersiniz.</li>
-    <li>Hesap başına bir kullanıcı; hesabınızı üçüncü kişilere devredemez veya satamazsınız.</li>
+    <li>Hesap başına bir kullanıcı sınırı vardır; hesabınızı üçüncü kişilere devredemez veya satamazsınız.</li>
     <li>Firebase Authentication ile kimlik doğrulama yapılır; sahte veya başkasına ait hesap açmak yasaktır.</li>
   </ol>
 
@@ -75,14 +87,14 @@
     <li><strong>Konum (kullanım sırasında):</strong> Yakındaki mekânlar, harita, mekân önerme/konum seçme.</li>
     <li><strong>Kamera:</strong> Uygulama içinden fotoğraf çekme.</li>
     <li><strong>Fotoğraf kitaplığı / medya:</strong> Galeriden görsel seçme.</li>
-    <li><strong>Bildirimler (isteğe bağlı):</strong> Fotoğraf onayı veya red bildirimleri.</li>
+    <li><strong>Bildirimler (isteğe bağlı):</strong> Fotoğraf onayı veya ret bildirimleri.</li>
     <li><strong>Beni hatırla (isteğe bağlı):</strong> Giriş bilgilerinin cihazda şifreli saklanması.</li>
   </ul>
   <p>İzinlerin işlenmesine ilişkin ayrıntılar Gizlilik Politikası’nda yer alır.</p>
 
   <h2>5. Kullanıcı İçeriği ve Lisans</h2>
 
-  <h3>5.1. Sizin yükümlülükleriniz</h3>
+  <h3>5.1. Sizin Yükümlülükleriniz</h3>
   <p>Yüklediğiniz her içerik için:</p>
   <ul>
     <li>İçeriğe ilişkin gerekli haklara (telif, portre, mekân izni vb.) sahip olduğunuzu veya paylaşım için yetkiniz olduğunu;</li>
@@ -90,7 +102,7 @@
     <li>Fotoğraf paylaşımında Uygulama içindeki açık rıza/onay kutusunu işaretlediğinizi kabul edersiniz.</li>
   </ul>
 
-  <h3>5.2. Yasaklı içerik ve davranış</h3>
+  <h3>5.2. Yasaklı İçerik ve Davranış</h3>
   <p>Aşağıdakiler kesinlikle yasaktır:</p>
   <ul>
     <li>Telif ihlali, sahte kimlik, dolandırıcılık, spam;</li>
@@ -100,59 +112,59 @@
     <li>Moderasyon veya şikayet sistemini kötüye kullanma.</li>
   </ul>
 
-  <h3>5.3. Bize verdiğiniz lisans</h3>
+  <h3>5.3. Bize Verdiğiniz Lisans</h3>
   <p>
-    Yüklediğiniz içerik üzerindeki mülkiyet size aittir. İçeriği yükleyerek, Hizmet Sağlayıcıya; içeriği barındırma,
+    Yüklediğiniz içerik üzerindeki mülkiyet size aittir. İçeriği yükleyerek Hizmet Sağlayıcıya içeriği barındırma,
     çoğaltma, uyarlama (ör. sıkıştırma), herkese açık gösterme, dağıtma ve moderasyon amacıyla dünya çapında,
     münhasır olmayan, devredilebilir, alt lisanslanabilir, telifsiz bir lisans verirsiniz. Hesap veya içerik silindiğinde
-    makul süre içinde sunuculardan kaldırılması hedeflenir (yedekler ve yasal saklama hariç).
+    makul süre içinde sunuculardan kaldırılması hedeflenir (yedekler ve yasal saklama zorunlulukları hariç).
   </p>
 
-  <h3>5.4. Moderasyon ve şikayet</h3>
+  <h3>5.4. Moderasyon ve Şikayet</h3>
   <p>
-    İçerikler ön inceleme veya sonradan moderasyon sürecine tabidir. Kullanıcılar içerik şikayet edebilir.
+    İçerikler ön inceleme veya sonradan moderasyon sürecine tabidir. Kullanıcılar içerikleri şikayet edebilir.
     Koşulları ihlal eden içerikler kaldırılabilir; hesaplar askıya alınabilir veya sonlandırılabilir.
-    Moderasyon kararları nihai takdirimize tabidir; her içeriğin anında kaldırılacağı taahhüt edilmez.
+    Moderasyon kararları nihai takdirimize tabidir; şikayet edilen her içeriğin anında kaldırılacağı taahhüt edilmez.
   </p>
 
   <h2>6. Fikri Mülkiyet</h2>
   <p>
     Uygulama yazılımı, tasarımı, markası “PhotoLoc”, logosu ve dokümantasyonu Hizmet Sağlayıcıya veya lisans verenlerine
     aittir. Bu Koşullar size yalnızca kişisel, ticari olmayan (ticari kullanım ayrı yazılı izne tabidir) kullanım için
-    sınırlı, devredilemez bir hak tanır. Tersine mühendislik, kaynak koda dönüştürme veya yetkisiz kopyalama yasaktır.
+    sınırlı ve devredilemez bir hak tanır. Tersine mühendislik, kaynak koda dönüştürme veya yetkisiz kopyalama kesinlikle yasaktır.
   </p>
 
   <h2>7. Üçüncü Taraf Hizmetler</h2>
   <p>
     Uygulama; Google Firebase, Google Maps, OpenStreetMap Nominatim, Expo push altyapısı ve uygulama mağazaları gibi
     üçüncü taraf hizmetlere bağlıdır. Bu hizmetlerin kesintisi, değişikliği veya politikaları Hizmeti etkileyebilir.
-    Üçüncü taraf hizmetlerinin kullanımı kendi şart ve gizlilik politikalarına tabidir.
+    Üçüncü taraf hizmetlerinin kullanımı ilgili sağlayıcıların kendi şart ve gizlilik politikalarına tabidir.
   </p>
 
   <h2>8. Ücretlendirme</h2>
   <p>
-    Uygulama şu an için ücretsiz sunulabilir. Gelecekte ücretli özellikler eklenirse kullanıcılar önceden bilgilendirilir.
+    Uygulama şu an için ücretsiz sunulmaktadır. Gelecekte ücretli özellikler eklenirse kullanıcılar önceden bilgilendirilir.
     Uygulama mağazası üzerinden yapılan satın alımlar (varsa) ilgili platformun ödeme şartlarına tabidir.
   </p>
 
   <h2>9. Hizmetin Askıya Alınması ve Sonlandırma</h2>
   <ul>
     <li>Bakım, güvenlik veya yasal zorunluluk nedeniyle Hizmet geçici olarak durdurulabilir.</li>
-    <li>Koşul ihlali, şikayet veya risk halinde içerik/hesap kısıtlanabilir veya silinebilir.</li>
-    <li>Siz istediğiniz zaman hesabınızı kapatabilir veya
+    <li>Koşul ihlali, şikayet veya risk halinde içerik/hesap kısıtlanabilir veya tamamen silinebilir.</li>
+    <li>Siz istediğiniz zaman uygulamanın içinden hesabınızı kapatabilir veya
     <a href="mailto:photoloc.destek@gmail.com">photoloc.destek@gmail.com</a> adresine “Hesap silme talebi” yazarak
-    veri silme talebinde bulunabilirsiniz (ayrıntılar Gizlilik Politikası’nda).</li>
+    veri silme talebinde bulunabilirsiniz (ayrıntılar Gizlilik Politikası’nda yer almaktadır).</li>
     <li>Hizmet Sağlayıcı, önceden bildirimde bulunarak veya acil hallerde Hizmeti tamamen sonlandırma hakkını saklı tutar.</li>
   </ul>
 
   <h2>10. Sorumluluk Reddi</h2>
   <p>
     HİZMET “OLDUĞU GİBİ” VE “MEVCUT OLDUĞU ŞEKİLDE” SUNULUR. YÜRÜRLÜKTEKİ KANUNLARIN İZİN VERDİĞİ AZAMİ ÖLÇÜDE;
-    SATILABİLİRLİK, BELİRLİ BİR AMACA UYGUNLUK, İHLAL ETMEME GARANTİLERİ DAHİL AÇIK VEYA ZIMNİ HİÇBİR GARANTİ VERİLMEZ.
+    SATILABİLİRLİK, BELİRLİ BİR AMACA UYGUNLUK, İHLAL ETMEME GARANTİLERİ DÂHİL AÇIK VEYA ZIMNİ HİÇBİR GARANTİ VERİLMEZ.
   </p>
   <p>
     Kullanıcı içeriğinden, üçüncü taraf hizmetlerinden, konum/harita hatalarından, fiziksel risklerden (kayalık, özel mülk,
-    hava koşulları vb.) veya veri kaybından doğan dolaylı, arızi, özel veya cezai zararlardan sorumlu değiliz.
+    kötü hava koşulları vb.) veya veri kaybından doğan dolaylı, arızi, özel veya cezai zararlardan sorumlu değiliz.
     Zorunlu tüketici mevzuatı kapsamındaki haklarınız saklıdır.
   </p>
 
@@ -171,28 +183,28 @@
 
   <h2>13. Uygulanacak Hukuk ve Uyuşmazlık</h2>
   <p>
-    Bu Koşullar Türkiye Cumhuriyeti kanunlarına tabidir. Uyuşmazlıklarda İstanbul (Merkez) Mahkeme ve İcra Daireleri
+    Bu Koşullar Türkiye Cumhuriyeti kanunlarına tabidir. Uyuşmazlıklarda İstanbul (Merkez) Mahkemeleri ve İcra Daireleri
     yetkilidir; ancak tüketici olarak ikamet ettiğiniz ülkede zorunlu tüketici koruma hükümleri ve yetkili mahkemeler
-    saklıdır. AB tüketicileri için ikamet ülkesi zorunlu hükümleri geçerli olabilir.
+    saklıdır. AB tüketicileri için ikamet ülkesinin zorunlu hükümleri geçerli olabilir.
   </p>
 
   <h2>14. Koşulların Değiştirilmesi</h2>
   <p>
     Koşullar güncellenebilir. Önemli değişiklikler Uygulama bildirimi veya güncellenmiş web sayfası ile duyurulur.
-    Değişiklik sonrası kullanıma devam, kabul sayılabilir. Değişikliği kabul etmiyorsanız kullanımı durdurmalı ve
+    Değişiklik sonrası kullanıma devam etmeniz, yeni koşulları kabul ettiğiniz anlamına gelir. Değişikliği kabul etmiyorsanız kullanımı durdurmalı ve
     hesabınızı kapatmalısınız.
   </p>
 
   <h2>15. Bölünebilirlik ve Feragat</h2>
   <p>
-    Herhangi bir hükmün geçersiz sayılması diğer hükümleri etkilemez. Bir hakkın kullanılmaması feragat sayılmaz.
+    Herhangi bir hükmün geçersiz sayılması diğer hükümleri etkilemez. Bir hakkın kullanılmaması, o haktan feragat edildiği anlamına gelmez.
   </p>
 
   <h2>16. Apple ve Google Ek Hükümleri</h2>
   <p>
     Uygulamayı Apple App Store veya Google Play üzerinden indirdiyseniz: Platform sahibi bu Koşulların tarafı değildir;
     yalnızca Uygulama lisansı size verilir. Platformun kendi kullanım şartları geçerlidir. Bakım ve destek yükümlülüğü
-    Hizmet Sağlayıcıya aittir (platformun yasal garantileri saklı).
+    Hizmet Sağlayıcıya aittir (platformun yasal garantileri saklıdır).
   </p>
 
   <h2>17. İletişim</h2>
