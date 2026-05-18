@@ -1,0 +1,294 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="description" content="PhotoLoc mobil uygulaması gizlilik politikası — KVKK ve GDPR kapsamında kişisel verilerin korunması." />
+  <title>PhotoLoc — Gizlilik Politikası</title>
+  <style>
+    :root { color-scheme: light dark; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+      max-width: 800px; margin: 0 auto; padding: 28px 20px 48px;
+      line-height: 1.65; color: #1a1714; background: #faf7f2;
+    }
+    h1 { font-size: 1.75rem; color: #c44f2c; margin-bottom: 0.25em; }
+    h2 { font-size: 1.15rem; margin-top: 2em; color: #2d2926; border-bottom: 1px solid #e4ddd4; padding-bottom: 0.35em; }
+    h3 { font-size: 1rem; margin-top: 1.25em; color: #4a4540; }
+    p, li { font-size: 0.95rem; }
+    ul, ol { padding-left: 1.35em; }
+    a { color: #c44f2c; }
+    .meta { color: #6b6560; font-size: 0.9rem; margin-bottom: 2em; }
+    .box { background: #fff; border: 1px solid #e4ddd4; border-radius: 12px; padding: 16px 18px; margin: 1em 0; }
+    table { width: 100%; border-collapse: collapse; font-size: 0.88rem; margin: 1em 0; }
+    th, td { border: 1px solid #e4ddd4; padding: 10px; text-align: left; vertical-align: top; }
+    th { background: #f0ede8; }
+    footer { margin-top: 3em; font-size: 0.85rem; color: #6b6560; }
+  </style>
+</head>
+<body>
+
+  <h1>Gizlilik Politikası</h1>
+  <p class="meta">
+    <strong>Uygulama:</strong> PhotoLoc (bundle: com.osman.photoloc / com.osman.photoloc)<br />
+    <strong>Yürürlük tarihi:</strong> 18 Mayıs 2026<br />
+    <strong>Son güncelleme:</strong> 18 Mayıs 2026
+  </p>
+
+  <p>
+    Bu Gizlilik Politikası (“Politika”), PhotoLoc mobil uygulamasını (“Uygulama”) kullanımınız sırasında
+    kişisel verilerinizin işlenmesine ilişkin usul ve esasları açıklar. Politika; 6698 sayılı Kişisel
+    Verilerin Korunması Kanunu (“KVKK”), Avrupa Birliği Genel Veri Koruma Tüzüğü (“GDPR”) ve ilgili
+    ikincil mevzuat ile Google Play ve Apple App Store geliştirici politikalarına uyum amacıyla
+    hazırlanmıştır.
+  </p>
+
+  <h2>1. Veri Sorumlusu ve İletişim</h2>
+  <p>
+    KVKK kapsamında veri sorumlusu: <strong>Osman Ertuğrul Kestioğlu</strong> (bireysel geliştirici; PhotoLoc mobil uygulaması).
+    Ticari şirket bulunmamaktadır (“Veri Sorumlusu”, “biz”, “bize”, “bizim”).
+  </p>
+  <div class="box">
+    <p style="margin:0"><strong>Destek e-postası (KVKK/GDPR başvuruları ve gizlilik):</strong><br />
+    <a href="mailto:photoloc.destek@gmail.com">photoloc.destek@gmail.com</a></p>
+  </div>
+  <p>
+    AB/AEA’da ikamet eden kullanıcılar için GDPR kapsamındaki taleplerinizi aynı kanaldan iletebilirsiniz.
+    Yasal süre içinde (KVKK’da en geç 30 gün; GDPR’da genellikle bir ay, karmaşık hallerde 3 aya kadar uzatılabilir) yanıt verilir.
+  </p>
+
+  <h2>2. Kapsam ve Tanımlar</h2>
+  <ul>
+    <li><strong>Kişisel veri:</strong> Kimliği belirli veya belirlenebilir gerçek kişiye ilişkin her türlü bilgi.</li>
+    <li><strong>İşleme:</strong> Elde etme, kaydetme, saklama, değiştirme, açıklama, silme vb. her türlü işlem.</li>
+    <li><strong>Kullanıcı içeriği (UGC):</strong> Mekân önerileri, fotoğraflar, yorumlar, puanlar ve şikayetler.</li>
+  </ul>
+  <p>Uygulama 13 yaş altına yönelik değildir. 13–18 yaş arası kullanıcıların yasal temsilci izniyle kullanması önerilir.</p>
+
+  <h2>3. Toplanan Kişisel Veri Kategorileri</h2>
+
+  <h3>3.1. Hesap ve kimlik doğrulama</h3>
+  <ul>
+    <li>E-posta adresi, kullanıcı adı</li>
+    <li>Firebase Authentication kullanıcı kimliği (UID)</li>
+    <li>Şifre (yalnızca Firebase tarafında hash’lenmiş; düz metin olarak tarafımızca saklanmaz)</li>
+  </ul>
+
+  <h3>3.2. Konum verileri</h3>
+  <p>
+    <strong>Yalnızca açık rızanız ve cihaz izinleriyle</strong>, Uygulama ön plandayken ve “kullanım sırasında”
+    (when in use) konum erişimi talep edilir (iOS: NSLocationWhenInUseUsageDescription; Android: ACCESS_FINE_LOCATION,
+    ACCESS_COARSE_LOCATION). Amaçlar: yakındaki mekânları listelemek/sıralamak, haritada göstermek, yeni mekân önerirken
+    konum seçmek veya mevcut konumu kullanmak.
+  </p>
+
+  <h3>3.3. Görsel ve içerik verileri</h3>
+  <ul>
+    <li>Kamera ile çekilen veya galeriden seçilen fotoğraflar (expo-camera, expo-image-picker)</li>
+    <li>Yükleme öncesi görsel sıkıştırma (expo-image-manipulator)</li>
+    <li>Mekân başlığı, açıklama, kategori, çekim zamanı önerileri, koordinatlar</li>
+    <li>Yorumlar, 1–5 yıldız puanları</li>
+    <li>Favori mekân kimlikleri ve isteğe bağlı favori grup adları</li>
+    <li>İçerik şikayetleri (report) ve moderasyon notları</li>
+  </ul>
+
+  <h3>3.4. Cihaz ve teknik veriler</h3>
+  <ul>
+    <li>Push bildirim kayıt token’ı (Expo Push / Firebase ile; yalnızca bildirim izni verilirse)</li>
+    <li>Tema tercihi (açık/koyu/sistem) — AsyncStorage</li>
+    <li>Onboarding tamamlanma durumu — AsyncStorage</li>
+    <li>“Beni hatırla” tercihi — AsyncStorage; e-posta ve şifre — expo-secure-store (cihazda şifreli)</li>
+    <li>iOS UserDefaults erişimi (CA92.1 — uygulama işlevselliği için)</li>
+    <li>Olağan günlük kayıtlar: işletim sistemi, uygulama sürümü, hata günlükleri (varsa)</li>
+  </ul>
+
+  <h3>3.5. Otomatik toplanmayan veriler</h3>
+  <p>
+    Uygulama, açıkça izin vermediğiniz sürece arka planda sürekli konum takibi yapmaz; mikrofon kaydı almaz
+    (expo-camera microphonePermission: false).
+  </p>
+
+  <h2>4. İşleme Amaçları ve Hukuki Sebepler</h2>
+  <table>
+    <thead>
+      <tr>
+        <th>Amaç</th>
+        <th>Veri</th>
+        <th>KVKK hukuki sebep</th>
+        <th>GDPR hukuki dayanak</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td>Hesap oluşturma, oturum, profil</td>
+        <td>E-posta, kullanıcı adı, UID</td>
+        <td>Sözleşmenin kurulması/ifası (m.5/2-c)</td>
+        <td>Sözleşme (Art. 6(1)(b))</td>
+      </tr>
+      <tr>
+        <td>Mekân keşfi, harita, favoriler</td>
+        <td>İçerik, favoriler, konum (izinle)</td>
+        <td>Sözleşme; açık rıza (konum için)</td>
+        <td>Sözleşme; rıza (Art. 6(1)(a))</td>
+      </tr>
+      <tr>
+        <td>Fotoğraf yükleme / moderasyon</td>
+        <td>Görseller, UGC, şikayetler</td>
+        <td>Sözleşme; meşru menfaat (güvenlik)</td>
+        <td>Sözleşme; meşru menfaat (Art. 6(1)(f))</td>
+      </tr>
+      <tr>
+        <td>Push bildirim (onay/red)</td>
+        <td>Push token</td>
+        <td>Açık rıza</td>
+        <td>Rıza (Art. 6(1)(a))</td>
+      </tr>
+      <tr>
+        <td>Beni hatırla</td>
+        <td>E-posta, şifre (cihazda)</td>
+        <td>Açık rıza</td>
+        <td>Rıza (Art. 6(1)(a))</td>
+      </tr>
+      <tr>
+        <td>Güvenlik, kötüye kullanım önleme</td>
+        <td>Log, IP (sağlayıcı kayıtları)</td>
+        <td>Meşru menfaat; hukuki yükümlülük</td>
+        <td>Meşru menfaat (Art. 6(1)(f))</td>
+      </tr>
+    </tbody>
+  </table>
+
+  <h2>5. Uygulama İzinleri (Özet)</h2>
+  <ul>
+    <li><strong>Konum (kullanım sırasında):</strong> Harita, yakınlık sıralaması, mekân ekleme.</li>
+    <li><strong>Kamera:</strong> Mekân fotoğrafı çekme.</li>
+    <li><strong>Fotoğraf kitaplığı / medya:</strong> Galeriden görsel seçme; iOS’ta isteğe bağlı kaydetme izni.</li>
+    <li><strong>Bildirimler:</strong> Fotoğraf onayı/red bildirimleri (isteğe bağlı).</li>
+  </ul>
+  <p>İzinleri cihaz ayarlarından her zaman geri alabilirsiniz; bazı özellikler kısıtlanabilir.</p>
+
+  <h2>6. Üçüncü Taraf Hizmet Sağlayıcılar ve Veri Aktarımı</h2>
+  <p>
+    Verileriniz, Uygulama işlevselliği için aşağıdaki hizmet sağlayıcılarla paylaşılabilir. Sağlayıcılar kendi
+    gizlilik politikalarına tabidir; önemli bağlantılar aşağıdadır.
+  </p>
+
+  <h3>6.1. Google Firebase (Google LLC)</h3>
+  <ul>
+    <li><strong>Firebase Authentication:</strong> Kimlik doğrulama</li>
+    <li><strong>Cloud Firestore:</strong> Profil, mekânlar, yorumlar, favoriler, şikayetler, bildirim token kayıtları</li>
+    <li><strong>Cloud Storage:</strong> Yüklenen fotoğraflar</li>
+    <li>Veri işleme yeri: Ağırlıklı olarak ABD/AB veri merkezleri (proje yapılandırmasına bağlı)</li>
+    <li>Politika: <a href="https://firebase.google.com/support/privacy" target="_blank" rel="noopener">firebase.google.com/support/privacy</a></li>
+  </ul>
+
+  <h3>6.2. Google Maps Platform</h3>
+  <p>
+    Harita görüntüleme (react-native-maps / Google Maps SDK). Harita kullanımında cihazınızın konumu ve harita
+    karoları Google’a iletilebilir.
+  </p>
+  <ul>
+    <li>Politika: <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">policies.google.com/privacy</a></li>
+  </ul>
+
+  <h3>6.3. OpenStreetMap Nominatim</h3>
+  <p>
+    Haritada adres/mekân araması için arama sorgunuz (metin) Nominatim API’sine gönderilir; User-Agent: PhotoLocApp/1.0.
+    Konum araması yapmadığınız sürece hassas konum gönderilmez; sonuç seçildiğinde koordinatlar Uygulama’da kullanılır.
+  </p>
+  <ul>
+    <li>Kullanım politikası: <a href="https://operations.osmfoundation.org/policies/nominatim/" target="_blank" rel="noopener">OSMF Nominatim Usage Policy</a></li>
+  </ul>
+
+  <h3>6.4. Expo (Expo LLC) — Push bildirimleri</h3>
+  <p>
+    Push token üretimi ve iletimi Expo altyapısı üzerinden; Apple Push Notification service (APNs) / Firebase Cloud Messaging.
+  </p>
+  <ul>
+    <li>Politika: <a href="https://expo.dev/privacy" target="_blank" rel="noopener">expo.dev/privacy</a></li>
+  </ul>
+
+  <h3>6.5. Apple ve Google (dağıtım platformları)</h3>
+  <p>
+    Uygulama mağazası işlemleri, cihaz uyumluluğu ve platform politikaları kapsamında Apple/Google ile sınırlı teknik
+    veri paylaşımı söz konusu olabilir.
+  </p>
+
+  <h3>6.6. Yurtdışına aktarım (KVKK m.9 / GDPR Bölüm V)</h3>
+  <p>
+    Firebase ve Google hizmetleri nedeniyle verileriniz Türkiye dışına aktarılabilir. Aktarım; Standard Contractual
+    Clauses (SCC), Google/Firebase veri işleme şartları ve KVKK Kurulu’nun yurtdışı aktarım usullerine dayanılarak
+    gerçekleştirilir. AB/AEA kullanıcıları için GDPR uyumlu aktarım mekanizmaları geçerlidir.
+  </p>
+
+  <h2>7. Saklama Süreleri</h2>
+  <ul>
+    <li><strong>Hesap verileri:</strong> Hesabınız aktif olduğu sürece; silme talebinden sonra makul süre içinde silinir (yedekler dahil, en geç 90 gün).</li>
+    <li><strong>Kullanıcı içeriği:</strong> Silmeniz veya moderasyon kararıyla kaldırılana kadar; yasal yükümlülükler saklı.</li>
+    <li><strong>Şikayet kayıtları:</strong> İnceleme ve hukuki koruma için en fazla 2 yıl.</li>
+    <li><strong>Push token:</strong> Hesap silinene veya bildirim izni kaldırılana kadar.</li>
+    <li><strong>Beni hatırla:</strong> Tercihi kapatana veya çıkış yapana kadar (Secure Store temizlenir).</li>
+    <li><strong>Sunucu günlükleri:</strong> Sağlayıcı varsayılanları (genellikle 30–90 gün).</li>
+  </ul>
+
+  <h2>8. Güvenlik Önlemleri</h2>
+  <p>
+    Firestore ve Storage için güvenlik kuralları; HTTPS ile aktarım; Firebase Auth ile kimlik doğrulama;
+    admin yetkileri için özel custom claims; şifrelerin hash’lenmesi; cihazda Secure Store. %100 güvenlik garanti
+    edilemez; ciddi ihlal durumunda yasal sürelerde bilgilendirme yapılır (KVKK/GDPR).
+  </p>
+
+  <h2>9. Otomatik Karar Verme ve Profilleme</h2>
+  <p>
+    Uygulama, yalnızca “en yakın” sıralama gibi konum tabanlı teknik sıralama yapar; hukuki veya benzeri önemli
+    etkiler doğuran otomatik karar veya profilleme yapılmaz.
+  </p>
+
+  <h2>10. Haklarınız</h2>
+
+  <h3>10.1. KVKK (Türkiye) kapsamında</h3>
+  <p>Kanunun 11. maddesi uyarınca; işlenip işlenmediğini öğrenme, bilgi talep etme, düzeltme, silme, aktarım,
+  itiraz, zararın giderilmesini talep etme haklarına sahipsiniz. KVKK başvurularınızı
+  <a href="mailto:photoloc.destek@gmail.com">photoloc.destek@gmail.com</a> adresine iletebilirsiniz.
+  Şikâyet: <a href="https://www.kvkk.gov.tr" target="_blank" rel="noopener">Kişisel Verileri Koruma Kurumu</a>.</p>
+
+  <h3>10.2. GDPR (AB/AEA) kapsamında</h3>
+  <p>Erişim, düzeltme, silme (“unutulma”), işlemeyi kısıtlama, taşınabilirlik, itiraz ve rızayı geri çekme;
+  denetim otoritesine şikâyet hakkı (ikamet ülkenizdeki DPA). Talepleriniz için destek:
+  <a href="mailto:photoloc.destek@gmail.com">photoloc.destek@gmail.com</a>.
+  Rıza dayalı işlemler (konum, bildirim, beni hatırla) rıza geri çekilince durdurulur.</p>
+
+  <h2>11. Hesap ve Veri Silme</h2>
+  <p>
+    Uygulama içinden çıkış yapabilir; hesap ve veri silme için <a href="mailto:photoloc.destek@gmail.com">photoloc.destek@gmail.com</a>
+    adresine “Hesap silme talebi” konulu e-posta gönderin. Kimliğinizi doğrulamak için kayıtlı e-posta adresinizden
+    yazmanız istenebilir. Silme, yasal saklama zorunlulukları ve anonimleştirilmiş istatistikler saklı kalmak kaydıyla uygulanır.
+  </p>
+
+  <h2>12. Çocukların Gizliliği</h2>
+  <p>
+    Uygulama bilerek 13 yaş altından kişisel veri toplamaz. Ebeveyn/veli olarak böyle bir kullanım fark ederseniz
+    <a href="mailto:photoloc.destek@gmail.com">photoloc.destek@gmail.com</a> adresine yazın; veriler silinir.
+  </p>
+
+  <h2>13. Politika Değişiklikleri</h2>
+  <p>
+    Politika güncellenebilir. Önemli değişiklikler Uygulama içi bildirim veya bu sayfanın güncellenmesiyle duyurulur.
+    Yürürlük tarihi sayfa başında belirtilir. Kullanıma devam, güncellenmiş metnin kabulü anlamına gelebilir;
+    mevzuatın gerektirdiği hallerde ayrıca onay istenir.
+  </p>
+
+  <h2>14. Uygulama Mağazası Gereklilikleri</h2>
+  <p>
+    Apple App Store ve Google Play Geliştirici Program politikalarına uyum için bu Politika herkese açık URL’de
+    yayınlanır ve Uygulama içinden erişilebilir. App Store “App Privacy” / Play Console “Veri güvenliği” bölümlerinde
+    beyan edilen veri türleri bu Politika ile tutarlı olmalıdır.
+  </p>
+
+  <footer>
+    <p>İlgili belge: <a href="terms-of-service.html">Kullanım Koşulları</a></p>
+    <p>© 2026 Osman Ertuğrul Kestioğlu · PhotoLoc. Tüm hakları saklıdır.</p>
+  </footer>
+
+</body>
+</html>
